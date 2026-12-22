@@ -721,8 +721,6 @@ speller:
     - derive/^Gnyuên$/Fnyuen/
     - derive/^Gnyuên$/Fnyueng/
     - derive/^Gnyuên$/Fnyun/
-    - derive/^Gnêi$/Fneei/
-    - derive/^Gnêi$/Fnei/
     - derive/^Gnên$/Fneen/
     - derive/^Gnên$/Fnen/
     - fuzz/^Gpak$/Fpa/
