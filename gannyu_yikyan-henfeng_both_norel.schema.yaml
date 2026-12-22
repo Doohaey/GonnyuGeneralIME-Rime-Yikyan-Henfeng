@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_yikyan-henfeng_both_norel
   name: yikyan-henfeng
-  version: "1.3.3"
+  version: "1.4.1"
 translator:
   dictionary: gannyu_yikyan-henfeng
   prism: gannyu_yikyan-henfeng
@@ -1103,18 +1103,42 @@ speller:
     - fuzz/^Gwuk$/Fwu/
     - derive/^Gwêi$/Fweei/
     - derive/^Gwêi$/Fwei/
+    - derive/^Gwêi$/Fweii/
+    - derive/^Gwêi$/Fwerii/
+    - derive/^Gwêi$/Fwirii/
+    - derive/^Gwêi$/Fwuirii/
     - fuzz/^Gwêk$/Fwe/
     - fuzz/^Gwêk$/Fwee/
     - derive/^Gwêk$/Fweek/
+    - fuzz/^Gwêk$/Fwei/
+    - derive/^Gwêk$/Fweik/
+    - fuzz/^Gwêk$/Fweiri/
+    - derive/^Gwêk$/Fweirik/
     - derive/^Gwêk$/Fwek/
     - fuzz/^Gwêk$/Fwep/
+    - fuzz/^Gwêk$/Fweri/
+    - derive/^Gwêk$/Fwerik/
+    - fuzz/^Gwêk$/Fwiri/
+    - derive/^Gwêk$/Fwirik/
+    - fuzz/^Gwêk$/Fwuiri/
+    - derive/^Gwêk$/Fwuirik/
     - fuzz/^Gwêk$/Fwê/
     - derive/^Gwên$/Fween/
+    - derive/^Gwên$/Fwein/
+    - derive/^Gwên$/Fweirin/
     - derive/^Gwên$/Fwen/
+    - derive/^Gwên$/Fwerin/
+    - derive/^Gwên$/Fwirin/
+    - derive/^Gwên$/Fwuirin/
     - derive/^Gwêng$/Fween/
     - derive/^Gwêng$/Fweeng/
+    - derive/^Gwêng$/Fweing/
+    - derive/^Gwêng$/Fweiring/
     - derive/^Gwêng$/Fwen/
     - derive/^Gwêng$/Fweng/
+    - derive/^Gwêng$/Fwering/
+    - derive/^Gwêng$/Fwiring/
+    - derive/^Gwêng$/Fwuiring/
     - fuzz/^Gxiak$/Fxia/
     - derive/^Gxiau$/Fxiao/
     - derive/^Gxieu$/Fxieru/
