@@ -3,7 +3,7 @@
 
 ---
 name: gannyu_yikyan-henfeng_new_rel
-version: "1.4.1"
+version: "1.4.3"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -172,6 +172,20 @@ use_preset_vocabulary: false
 一料	Gyik liao	100000
 一料	yi Gliau	100000
 一料	yi liao	100000
+一点	Gyek Gdiên	100000
+一点	Gyik Gdiên	100000
+一点	Gyik dian	100000
+一点	yi Gdiên	100000
+一点	yi dian	100000
+一点儿	Gyek Gdiên Gê	100000
+一点儿	Gyik Gdiên Gê	100000
+一点儿	Gyik Gdiên er	100000
+一点儿	Gyik dian Gê	100000
+一点儿	Gyik dian er	100000
+一点儿	yi Gdiên Gê	100000
+一点儿	yi Gdiên er	100000
+一点儿	yi dian Gê	100000
+一点儿	yi dian er	100000
 一直	Gyek Gcêk	100000
 一直	Gyek zhi	100000
 一直	Gyik Gcêk	100000
@@ -287,6 +301,16 @@ use_preset_vocabulary: false
 不	Gbuek	200000
 不	Gbêk	200000
 不	bu	200000
+不识好歹	Gbuek Gsêk Ghau Gdai	100000
+不识好歹	Gbêk Gsêk Ghau Gdai	100000
+不识好歹	Gbêk Gsêk hao Gdai	100000
+不识好歹	Gbêk shi Ghau Gdai	100000
+不识好歹	Gbêk shi hao Gdai	100000
+不识好歹	bu Gsêk Ghau Gdai	100000
+不识好歹	bu Gsêk hao Gdai	100000
+不识好歹	bu shi Ghau Gdai	100000
+不识好歹	bu shi hao Gdai	100000
+不识好歹	bu shi hao dai	100000
 与	Gyu	200000
 丏	Gmiên	80000
 丏	mian	80000
@@ -1833,6 +1857,9 @@ use_preset_vocabulary: false
 叮	ding	120000
 可	Gko	170000
 可	ke	170000
+可以	Gko Gyi	100000
+可以	ke Gyi	100000
+可以	ke yi	100000
 可能	Gko Gbo	100000
 可能	Gko neng	100000
 可能	ke Gbo	100000
@@ -2366,6 +2393,8 @@ use_preset_vocabulary: false
 喙	Ghuoi	80000
 喙	hui	80000
 喜	Gxi	130000
+喜欢	Gxi Ghuan	100000
+喜欢	Gxi Ghuon	100000
 喝	Ghok	135000
 喝	he	135000
 喟	Gkuêi	80000
@@ -5572,6 +5601,9 @@ use_preset_vocabulary: false
 擅	shan	110000
 操	Gcau	150000
 操	cao	150000
+操你妈	Gcau Gni Gma	100000
+操你妈	cao Gni Gma	100000
+操你妈	cao ni ma	100000
 擎	Gqin	110000
 擎	qing	110000
 擐	Ghuan	80000
@@ -5692,6 +5724,10 @@ use_preset_vocabulary: false
 敲	qiao	120000
 整	Gzên	120000
 整	zheng	120000
+整天	Gzên Gtiên	100000
+整天	Gzên tian	100000
+整天	zheng Gtiên	100000
+整天	zheng tian	100000
 敷	Gfu	120000
 文	Gwên	200000
 文	wen	200000
@@ -6118,6 +6154,11 @@ use_preset_vocabulary: false
 有	Gyiu	100000
 有	you	200000
 朋	Gpung	120000
+朋友	Gpung Gyeu	100000
+朋友	Gpung Gyiu	100000
+朋友	Gpung you	100000
+朋友	peng Gyeu	100000
+朋友	peng you	100000
 服	Gfuek	140000
 服	Gfuk	140000
 服	fu	140000
@@ -6149,6 +6190,9 @@ use_preset_vocabulary: false
 末	mo	145000
 本	Gbên	200000
 本	ben	200000
+本来	Gbên Glai	100000
+本来	ben Glai	100000
+本来	ben lai	100000
 札	Gzak	90000
 札	zha	90000
 术	Gxyuêk	110001
@@ -7110,6 +7154,10 @@ use_preset_vocabulary: false
 没	Gmu	100000
 没	Gmêk	200000
 没	mei	200000
+没有	Gmêk Gyeu	100000
+没有	Gmêk you	100000
+没有	mei Gyeu	100000
+没有	mei you	100000
 沣	Gfung	80000
 沥	Glik	110000
 沥	li	110000
@@ -9740,6 +9788,11 @@ use_preset_vocabulary: false
 社	Gsa	120000
 社	Gsê	120000
 社	she	120000
+社交	Gsa Ggau	100000
+社交	Gsa jiao	100000
+社交	Gsê Ggau	100000
+社交	she Ggau	100000
+社交	she jiao	100000
 祀	Gcï	107020
 祀	si	107020
 祁	Gqi	80000
@@ -10852,6 +10905,15 @@ use_preset_vocabulary: false
 老	Glau	200000
 老	Glo	100000
 老	lao	200000
+老人家	Glau Gnin Gga	100000
+老人家	Glau Gnin jia	100000
+老人家	Glau Gniên Gga	100000
+老人家	Glau ren Gga	100000
+老人家	Glau ren jia	100000
+老人家	lao Gnin Gga	100000
+老人家	lao Gnin jia	100000
+老人家	lao ren Gga	100000
+老人家	lao ren jia	100000
 老倌	Glau Gguên	100000
 老倌	Glau guan	100000
 老倌	lao Gguên	100000
@@ -10873,6 +10935,13 @@ use_preset_vocabulary: false
 老大人	lao Gtai ren	100000
 老大人	lao da Gnin	100000
 老大人	lao da ren	100000
+老太婆	Glau Gtai Gpo	100000
+老太婆	lao Gtai Gpo	100000
+老太婆	lao tai po	100000
+老头	Glau Gtiu	100000
+老头	Glau tou	100000
+老头	lao Gtiu	100000
+老头	lao tou	100000
 老妪	Glau Gyu	100000
 老妪	lao Gyu	100000
 老妪	lao yu	100000
@@ -12567,6 +12636,10 @@ use_preset_vocabulary: false
 衢	Gqyu	80000
 衢	qu	80000
 衣	Gyi	120000
+衣服	Gyi Gfuek	100000
+衣服	Gyi Gfuk	100000
+衣服	Gyi fu	100000
+衣服	yi fu	100000
 衣裳	Gyi Gsan	100000
 衣裳	Gyi shang	100000
 衣裳	yi shang	100000
@@ -13296,6 +13369,10 @@ use_preset_vocabulary: false
 赵	zhao	145000
 赶	Ggong	120000
 赶	gan	120000
+赶紧	Ggong Gjin	100000
+赶紧	Ggong Gjiên	100000
+赶紧	gan Gjin	100000
+赶紧	gan jin	100000
 起	Gqi	170000
 趁	Gcên	120000
 趁	chen	120000
